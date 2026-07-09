@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verdant — Restaurant Landing Page</title>
+<style>
+  :root {
+    --bg: #faf7f0;
+    --dark: #23281f;
+    --olive: #4a5d3a;
+    --gold: #b8863b;
+    --cream: #f1ece0;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Georgia', serif;
+    background: var(--bg);
+    color: var(--dark);
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 48px;
+    border-bottom: 1px solid #e0d8c5;
+  }
+
+  nav .logo { font-size: 1.4rem; font-weight: bold; letter-spacing: 1px; }
+  nav .logo span { color: var(--gold); }
+
+  nav ul { list-style: none; display: flex; gap: 32px; }
+  nav a { text-decoration: none; color: var(--dark); font-size: 0.95rem; }
+  nav a:hover { color: var(--gold); }
+
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 48px;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .hero-text { flex: 1; min-width: 300px; }
+  .hero-text .tag { color: var(--gold); letter-spacing: 3px; font-size: 0.8rem; text-transform: uppercase; margin-bottom: 16px; display: block; }
+  .hero-text h1 { font-size: 3rem; line-height: 1.1; margin-bottom: 20px; }
+  .hero-text p { color: #5c5c52; max-width: 420px; margin-bottom: 28px; font-family: sans-serif; }
+
+  .btn {
+    display: inline-block;
+    background: var(--olive);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 2px;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: background 0.2s;
+  }
+  .btn:hover { background: var(--dark); }
+
+  .hero-image {
+    flex: 1;
+    min-width: 280px;
+    height: 340px;
+    background: linear-gradient(135deg, var(--olive), var(--gold));
+    border-radius: 4px;
+  }
+
+  .menu {
+    background: var(--cream);
+    padding: 72px 48px;
+  }
+
+  .section-title {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+  .section-title span { color: var(--gold); letter-spacing: 3px; font-size: 0.8rem; text-transform: uppercase; font-family: sans-serif; }
+  .section-title h2 { font-size: 2.2rem; margin-top: 8px; }
+
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 32px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .menu-item {
+    background: white;
+    padding: 28px;
+    border-radius: 4px;
+    border: 1px solid #e5ddc9;
+  }
+
+  .menu-item .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px dashed #d8cfb8;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+  }
+
+  .menu-item h3 { font-size: 1.1rem; }
+  .menu-item .price { color: var(--gold); font-weight: bold; }
+  .menu-item p { font-family: sans-serif; font-size: 0.85rem; color: #7a7a6f; }
+
+  footer {
+    text-align: center;
+    padding: 40px;
+    font-family: sans-serif;
+    font-size: 0.85rem;
+    color: #8a8a7d;
+  }
+
+  @media (max-width: 700px) {
+    nav ul { display: none; }
+    .hero { padding: 48px 24px; text-align: center; justify-content: center; }
+    .hero-text p { margin-left: auto; margin-right: auto; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Verdant<span>.</span></div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Menu</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-text">
+    <span class="tag">Farm to table</span>
+    <h1>Slow food, made with intention.</h1>
+    <p>Seasonal ingredients, sourced locally, cooked simply. A quiet dining room for people who care about where their food comes from.</p>
+    <a href="#" class="btn">Reserve a Table</a>
+  </div>
+  <div class="hero-image"></div>
+</section>
+
+<section class="menu">
+  <div class="section-title">
+    <span>Our Menu</span>
+    <h2>Today's Selections</h2>
+  </div>
+  <div class="menu-grid">
+    <div class="menu-item">
+      <div class="row">
+        <h3>Roasted Beet Salad</h3>
+        <span class="price">$12</span>
+      </div>
+      <p>Whipped goat cheese, candied walnuts, citrus vinaigrette.</p>
+    </div>
+    <div class="menu-item">
+      <div class="row">
+        <h3>Herb-Crusted Salmon</h3>
+        <span class="price">$26</span>
+      </div>
+      <p>Grilled asparagus, lemon butter sauce, wild rice.</p>
+    </div>
+    <div class="menu-item">
+      <div class="row">
+        <h3>Wild Mushroom Risotto</h3>
+        <span class="price">$19</span>
+      </div>
+      <p>Arborio rice, parmesan, truffle oil, fresh thyme.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Verdant Restaurant — Built with HTML &amp; CSS
+</footer>
+
+</body>
+</html>
